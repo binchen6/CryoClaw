@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-16T08:41:49.524Z",
+  "updatedAt": "2026-12-17T22:15:10.775Z",
   "note": "WebBridge binary sha256 pins. App fetches this file at repair time (jsDelivr then raw.githubusercontent) and caches it locally for 24h. When upstream rebuilds the `latest` artifacts (same byte length, new Go build ID — observed twice on 2026-09-10), update this file instead of shipping a new app release. Values must be 64-hex sha256 of `https://kimi-web-img.moonshot.cn/webbridge/latest/releases/<name>`.",
   "pins": {
     "kimi-webbridge-windows-amd64.exe": [
@@ -27,14 +27,14 @@
   },
   "extension": {
     "id": "fldmhceldgbpfpkbgopacenieobmligc",
-    "version": "2.0.42",
-    "file": "resources/webbridge/extension/kimi-webbridge-2.0.42.crx",
+    "version": "2.0.43",
+    "file": "resources/webbridge/extension/kimi-webbridge-2.0.43.crx",
     "sha256": [
+      "02539378ce8a157330cd2d54dc50045dcdfb87be8fced787958265c6de489cad",
       "f387afce2e5b5ff8fea50b87d21c2ce69c21a0bc62d7645a4672b0eb7ceeceb1",
       "71060bfae03c13d3640bba8013c858d07d7a5ae90002d0a70bdfd2c0eb4d2f90",
       "00a2e2efc23002e573bb1c6c3689d0be290aeb489c5b34d97a3026fa06cfe202",
-      "7291350b408c96f4b9622b6fdc2696e73fc6ddcbcd06b68fd7a77a4ebd396dfb",
-      "e33c389f32c6e7d29411cb99231b3e0dee4bbd1b729036ff7bde110f6c8e034e"
+      "7291350b408c96f4b9622b6fdc2696e73fc6ddcbcd06b68fd7a77a4ebd396dfb"
     ]
   }
 }
