@@ -1,28 +1,28 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-23T23:13:09.894Z",
+  "updatedAt": "2026-12-26T13:25:57.427Z",
   "note": "WebBridge binary sha256 pins. App fetches this file at repair time (jsDelivr then raw.githubusercontent) and caches it locally for 24h. When upstream rebuilds the `latest` artifacts (same byte length, new Go build ID — observed twice on 2026-09-10), update this file instead of shipping a new app release. Values must be 64-hex sha256 of `https://kimi-web-img.moonshot.cn/webbridge/latest/releases/<name>`.",
   "pins": {
     "kimi-webbridge-windows-amd64.exe": [
+      "26adf716ce70b1203ede948535acd767aa287144f461d11a92b93898f30c7a44",
       "9d3c1ccaf6c7c06af6473a036a8cb0bab325307f69de2a66130e02839392f6ca",
       "fa20580bc8e3b690a59d037daf2de191512a6562629f785011b9c6a42073eaee",
       "64a748589ba998332dd8a0a99b2d1750410865eb29208b4275593d7b71d56953",
-      "6bbdf018d1de0177cc6b53e68a5a223ab33e3bc11a4229bcfdae650cc81f5687",
-      "522124b2090e85eea851b374dddab5ffab4040534c7aea76c4c41329d35dfbaa"
+      "6bbdf018d1de0177cc6b53e68a5a223ab33e3bc11a4229bcfdae650cc81f5687"
     ],
     "kimi-webbridge-darwin-arm64": [
+      "eaa80b4e99d4dbbda8ef3501a1b3a025dde8e084d581b508c664afa1137e39a9",
       "c704a48a7da993ea2c14762edcbc207b89afe062fff6d055fe6fccf6210912f8",
       "08d2db919eb480533655316659315710c3b73ac7d48fcab8fedff7d6c1b7b1d2",
       "c94258f75a0a77424dbd2a5ce37ea7d9acc2a7e5937a53f49753529bda0d4167",
-      "64b191adf512ac6dff73612c2262b80760167ab02c4ef6c7f4598fc61783b347",
-      "6315edbb409daa95021adb430d2d30ec7bcf910f3ed099872284ee1893acc216"
+      "64b191adf512ac6dff73612c2262b80760167ab02c4ef6c7f4598fc61783b347"
     ],
     "kimi-webbridge-darwin-amd64": [
+      "2f450b1424aedce2cb76dac386fcc24e1af23fcb56c1c3d222944cff51adab68",
       "8db79d58dd1c60f156a141e8489bb11ce9e8ce338c49688c228bdc373f21a6ab",
       "32bc3c27737b0ee2e458efded40bce0f60d1e3c66027c57cb4331875ea7c565a",
       "7422cb8fa13bfc66d04eaf65d25ad60f4903dc9522c04a71af7724f0a21ddf4d",
-      "5f53295faaa028d5c12be9b9bd5d8a988ccc719a82f81d5205f749eda9bf0b48",
-      "692b18d9c8240e779b15090e7665729309c4653688042d76dabdc954f0d6e683"
+      "5f53295faaa028d5c12be9b9bd5d8a988ccc719a82f81d5205f749eda9bf0b48"
     ]
   },
   "extension": {
