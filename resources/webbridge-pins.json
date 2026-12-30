@@ -1,40 +1,40 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-26T13:25:57.427Z",
+  "updatedAt": "2026-12-30T19:42:54.970Z",
   "note": "WebBridge binary sha256 pins. App fetches this file at repair time (jsDelivr then raw.githubusercontent) and caches it locally for 24h. When upstream rebuilds the `latest` artifacts (same byte length, new Go build ID — observed twice on 2026-09-10), update this file instead of shipping a new app release. Values must be 64-hex sha256 of `https://kimi-web-img.moonshot.cn/webbridge/latest/releases/<name>`.",
   "pins": {
     "kimi-webbridge-windows-amd64.exe": [
+      "1bf95d6e476590d020b53ef3eb30029afdec440b5c95096e4ae0e44bf3637d3f",
       "26adf716ce70b1203ede948535acd767aa287144f461d11a92b93898f30c7a44",
       "9d3c1ccaf6c7c06af6473a036a8cb0bab325307f69de2a66130e02839392f6ca",
       "fa20580bc8e3b690a59d037daf2de191512a6562629f785011b9c6a42073eaee",
-      "64a748589ba998332dd8a0a99b2d1750410865eb29208b4275593d7b71d56953",
-      "6bbdf018d1de0177cc6b53e68a5a223ab33e3bc11a4229bcfdae650cc81f5687"
+      "64a748589ba998332dd8a0a99b2d1750410865eb29208b4275593d7b71d56953"
     ],
     "kimi-webbridge-darwin-arm64": [
+      "9f9222cdc48b09f4e1a3a65f44d0f90aaf82d142378cd0fef0b683b12f3576a1",
       "eaa80b4e99d4dbbda8ef3501a1b3a025dde8e084d581b508c664afa1137e39a9",
       "c704a48a7da993ea2c14762edcbc207b89afe062fff6d055fe6fccf6210912f8",
       "08d2db919eb480533655316659315710c3b73ac7d48fcab8fedff7d6c1b7b1d2",
-      "c94258f75a0a77424dbd2a5ce37ea7d9acc2a7e5937a53f49753529bda0d4167",
-      "64b191adf512ac6dff73612c2262b80760167ab02c4ef6c7f4598fc61783b347"
+      "c94258f75a0a77424dbd2a5ce37ea7d9acc2a7e5937a53f49753529bda0d4167"
     ],
     "kimi-webbridge-darwin-amd64": [
+      "744372d8f3ff7a42e53faf8faf92940a7c6848c63911bdd8b65da91d914037c5",
       "2f450b1424aedce2cb76dac386fcc24e1af23fcb56c1c3d222944cff51adab68",
       "8db79d58dd1c60f156a141e8489bb11ce9e8ce338c49688c228bdc373f21a6ab",
       "32bc3c27737b0ee2e458efded40bce0f60d1e3c66027c57cb4331875ea7c565a",
-      "7422cb8fa13bfc66d04eaf65d25ad60f4903dc9522c04a71af7724f0a21ddf4d",
-      "5f53295faaa028d5c12be9b9bd5d8a988ccc719a82f81d5205f749eda9bf0b48"
+      "7422cb8fa13bfc66d04eaf65d25ad60f4903dc9522c04a71af7724f0a21ddf4d"
     ]
   },
   "extension": {
     "id": "fldmhceldgbpfpkbgopacenieobmligc",
-    "version": "2.0.45",
-    "file": "resources/webbridge/extension/kimi-webbridge-2.0.45.crx",
+    "version": "2.1.2",
+    "file": "resources/webbridge/extension/kimi-webbridge-2.1.2.crx",
     "sha256": [
+      "3c73c615e5eb4728a9d06e00b228031d6b0db5deba9276df9bf077753bef7abb",
       "c17f5f98885e9fd2f5446e6dc5bf3aed0c636430729ceb224434b19a3d9dfa22",
       "07af1de544ee0fa0368493ab56bc4f1ed0b89b86a821d1836ea10c1fef360344",
       "02539378ce8a157330cd2d54dc50045dcdfb87be8fced787958265c6de489cad",
-      "f387afce2e5b5ff8fea50b87d21c2ce69c21a0bc62d7645a4672b0eb7ceeceb1",
-      "71060bfae03c13d3640bba8013c858d07d7a5ae90002d0a70bdfd2c0eb4d2f90"
+      "f387afce2e5b5ff8fea50b87d21c2ce69c21a0bc62d7645a4672b0eb7ceeceb1"
     ]
   }
 }
